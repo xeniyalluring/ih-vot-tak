@@ -1,0 +1,4 @@
+import crypto from 'node:crypto';
+function key(){const b=Buffer.from(process.env.MFA_ENCRYPTION_KEY||'','base64');if(b.length!==32)throw Error('MFA_ENCRYPTION_KEY must be 32 bytes base64');return b}
+export function seal(text){const iv=crypto.randomBytes(12);const c=crypto.createCipheriv('aes-256-gcm',key(),iv);const ciphertext=Buffer.concat([c.update(text,'utf8'),c.final()]);return 'v1:'+Buffer.concat([iv,c.getAuthTag(),ciphertext]).toString('base64')}
+export function unseal(value){if(typeof value!=='string'||!value.startsWith('v1:'))throw Error('unencrypted MFA value');const b=Buffer.from(value.slice(3),'base64');if(b.length<29)throw Error('bad ciphertext');const d=crypto.createDecipheriv('aes-256-gcm',key(),b.subarray(0,12));d.setAuthTag(b.subarray(12,28));return Buffer.concat([d.update(b.subarray(28)),d.final()]).toString('utf8')}

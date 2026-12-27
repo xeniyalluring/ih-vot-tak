@@ -1,0 +1,19 @@
+[Unit]
+Description=IH VOT TAK Node API
+After=network-online.target postgresql.service
+Wants=network-online.target
+[Service]
+Type=simple
+User=ihvt
+Group=ihvt
+WorkingDirectory=/opt/ihvt
+EnvironmentFile=/etc/ihvt/api.env
+ExecStart=/usr/bin/node /opt/ihvt/server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

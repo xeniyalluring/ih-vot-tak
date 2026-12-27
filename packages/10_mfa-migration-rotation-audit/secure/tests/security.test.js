@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {randomBytes} from 'node:crypto';import {seal,unseal} from '../mfa-crypto.js';import {clientIp} from '../ip-utils.js';
+test('AES GCM roundtrip and tamper rejection',()=>{process.env.MFA_ENCRYPTION_KEY=randomBytes(32).toString('base64');const c=seal('0123456789abcdef');assert.equal(unseal(c),'0123456789abcdef');const b=Buffer.from(c.slice(3),'base64');b[b.length-1]^=1;assert.throws(()=>unseal('v1:'+b.toString('base64')))});
+test('only loopback proxy can provide validated IP',()=>{assert.equal(clientIp('198.51.100.2','203.0.113.9'),'198.51.100.2');assert.equal(clientIp('127.0.0.1','203.0.113.9'),'203.0.113.9');assert.equal(clientIp('127.0.0.1','evil'),'127.0.0.1')});
