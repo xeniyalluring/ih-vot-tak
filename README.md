@@ -42,8 +42,9 @@
 
 ## Что уже проверено (локально)
 
-- `backend/tests`: 9 из 10 тестов проходят, 1 (PostgreSQL-интеграция) пропущен —
-  нужна отдельная тестовая база (`TEST_DATABASE_URL=… npm test`).
+- `backend/tests`: 20 из 20 тестов проходят на локальной PostgreSQL 19 (`ihvt_test`):
+  включая RLS-изоляцию A/B (B04) и конкурентные начисления (B05) — протокол
+  `ops/B04_B05_PROTOCOL_RU.md`. Без `TEST_DATABASE_URL` интеграционные тесты пропускаются.
 - `ops/check_workflow.py` — «PASS: YAML structure and required CI safeguards».
 - Синтаксис `restore-ci.sh`, `verify-restore.sh`, `backup-staging.sh`, `check-mfa-secrets.mjs` — в порядке.
 - CI в GitHub и реальная PostgreSQL/VPS не запускались: это и есть блокеры B01–B02, B06.
