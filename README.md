@@ -41,7 +41,7 @@
 |---|---|---|---|
 | B01 | CI восстановления в GitHub | закрыт: workflow зелёный (`PostgreSQL restore CI`) | DevOps |
 | B02 | Восстановление реального staging-дампа | открыт | DBA |
-| B03 | MFA-секреты: миграция и проверка без вывода секретов | открыт | Security |
+| B03 | MFA-секреты: миграция и проверка без вывода секретов | открыт: процедура проверена на синтетике (`ops/B03_PROTOCOL_RU.md`), на реальной базе не выполнялось | Security |
 | B04 | Доступ A/B: отрицательные тесты чтения/записи и RLS | закрыт локально, протокол `ops/B04_B05_PROTOCOL_RU.md` | Backend QA |
 | B05 | Двойные начисления: конкурентность и уникальность eventId | закрыт локально, протокол `ops/B04_B05_PROTOCOL_RU.md` | Backend |
 | B06 | VPS: закрытый PostgreSQL, HTTPS, MFA администратора | открыт | DevOps |
@@ -55,6 +55,7 @@
 - `backend/tests`: 20 из 20 тестов проходят на локальной PostgreSQL 19 (`ihvt_test`):
   включая RLS-изоляцию A/B (B04) и конкурентные начисления (B05) — протокол
   `ops/B04_B05_PROTOCOL_RU.md`. Без `TEST_DATABASE_URL` интеграционные тесты пропускаются.
+- B03 (MFA): `backend/migrate-mfa.mjs` и `ops/check-mfa-secrets.mjs` прогнаны на отдельной синтетической базе `ihvt_b03`: 2+1 открытых секрета зашифрованы, сканер PASS, повторный прогон идемпотентен, отрицательный тест ловит открытое значение — `ops/B03_PROTOCOL_RU.md`.
 - `ops/check_workflow.py` — «PASS: YAML structure and required CI safeguards».
 - Синтаксис `restore-ci.sh`, `verify-restore.sh`, `backup-staging.sh`, `check-mfa-secrets.mjs` — в порядке.
 - Реальная PostgreSQL и VPS не запускались: это и есть блокеры B02 и B06.
