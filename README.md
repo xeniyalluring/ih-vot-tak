@@ -10,6 +10,12 @@
 
 **Это демо: пилот закрыт блокерами.** Реальные деньги и Kaspi в пилот не входят.
 
+## Новогодний эфир — 1 января 2027
+
+Платная трансляция на канале Xeni Y Alluring: https://youtube.com/live/MtD5i7GkiZM —
+1 января в 12:00 (Кызылорда), 290 ₸ за час, Kaspi Gold +7 771 834 4274.
+Подробности и запуск: `media/newyear/LIVE.md`.
+
 ## Что где
 
 - `docs/` — статическое демо для GitHub Pages: `index.html` (WATCH, WRITE, SHOP, THEATRE) и `catalog.html` (каталог с поиском и фильтрами).
