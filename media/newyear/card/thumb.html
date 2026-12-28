@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Обложка эфира 1280×720</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1280px; height:720px; }
+  .card {
+    position:relative; width:1280px; height:720px; overflow:hidden;
+    background:#04121f url('bg.png') center/cover no-repeat;
+    font-family: "Georgia", "Times New Roman", serif; color:#f7efdd;
+  }
+  .card::after { content:""; position:absolute; inset:0;
+    background: radial-gradient(ellipse at 50% 46%, rgba(3,18,30,.88) 0%, rgba(3,18,30,.74) 48%, rgba(3,18,30,.2) 80%); }
+  .content { position:relative; z-index:2; height:100%; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; text-align:center; padding:0 60px; }
+  .year { font-size:26px; letter-spacing:12px; color:#e8c57a; opacity:.9; }
+  h1 { font-size:96px; line-height:1.02; font-weight:400; margin:14px 0 8px;
+       color:#f6d998; text-shadow:0 4px 28px rgba(0,0,0,.6); }
+  .sub { font-family: "Helvetica Neue", Arial, sans-serif; font-size:34px; color:#e9f1f6; }
+  .line { width:150px; height:2px; background:linear-gradient(90deg, transparent, #e8c57a, transparent); margin:22px 0 26px; }
+  .pay { font-family: "Helvetica Neue", Arial, sans-serif; font-size:30px; line-height:1.45; color:#f4efe4; }
+  .pay b { color:#ffffff; font-weight:700; }
+  .note { font-family: "Helvetica Neue", Arial, sans-serif; font-size:24px; color:#bcd0dc; margin-top:12px; }
+  .plan { position:absolute; left:0; right:0; bottom:22px; z-index:2; text-align:center;
+    font-family:"Helvetica Neue", Arial, sans-serif; font-size:18px; letter-spacing:3px; color:#8fa9b8; text-transform:uppercase; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="content">
+      <div class="year">2027 · IH VOT TAK</div>
+      <h1>Новогодний эфир</h1>
+      <div class="sub">1 января, 12:00 · канал Xeni Y Alluring</div>
+      <div class="line"></div>
+      <div class="pay">290 ₸ за час · Kaspi Gold <b>+7 771 834 4274</b></div>
+      <div class="note">В сообщении к переводу — «НГ» и ваше имя</div>
+    </div>
+    <div class="plan">IH VOT TAK</div>
+  </div>
+</body>
+</html>
