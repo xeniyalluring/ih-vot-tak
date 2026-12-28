@@ -1,0 +1,4 @@
+file 'normalized/jack_frost_1934.mp4'
+file 'normalized/christmas_comes_but_once_a_year_1936.mp4'
+file 'normalized/santas_surprise_1947.mp4'
+file 'normalized/snow_foolin_1949.mp4'
