@@ -1,0 +1,141 @@
+{
+ "note": "WATCH: 5 платформ с оценкой PayoutFacts + 9 приложений без оценки (проверены 2026-12-28)",
+ "platforms": [
+  {
+   "name": "VYBS",
+   "kind": "игры",
+   "score": 83,
+   "verdict": "платят надёжно",
+   "url": "https://vybs.co/",
+   "source": "payoutfacts.com/apps",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "BESTPLAY",
+   "kind": "игры",
+   "score": 67,
+   "verdict": "платят надёжно",
+   "url": "https://bestplay.app/",
+   "source": "payoutfacts.com/apps",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "Mistplay",
+   "kind": "игры",
+   "score": 67,
+   "verdict": "платят, правила ужесточаются",
+   "url": "https://www.mistplay.com/",
+   "source": "payoutfacts.com/apps",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "Money Video: Earn Cash",
+   "kind": "видео и реклама",
+   "score": 55,
+   "verdict": "смешанные сигналы",
+   "url": "https://play.google.com/store/apps/details?id=com.cash.star.earn.money.game",
+   "source": "payoutfacts.com/apps",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "Freecash",
+   "kind": "задания и игры",
+   "score": 52,
+   "verdict": "платят, правила ужесточаются",
+   "url": "https://freecash.com/",
+   "note": "Казахстан есть в списке вывода на PayPal",
+   "source": "payoutfacts.com",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "MixReels",
+   "kind": "видео (короткие драмы) + реклама",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.Mix.Reels",
+   "note": "Google Play 4.7, 711K оценок; отзывы: вывод висит на «Verifying», у крупных сумм условия растут; в статьях (Индонезия) подтверждены только мелкие выплаты",
+   "source": "Google Play, payoutfacts.com/apps (нет в списке 155 приложений)",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Meow Merge Haven",
+   "kind": "игра (merge, коты)",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.meow.mergehaven",
+   "note": "100K+ скачиваний, разработчик Intelligence Stream, 18+, реклама; выплаты зависят от страны; в описании: не весь баланс можно вывести, сроки не гарантированы",
+   "source": "Google Play; lensasumbawa.com 21.11.2026; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "ReelEarn: Watch & Cash",
+   "kind": "видео (короткие драмы) + реклама",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.pixeltaprush",
+   "note": "Google Play 4.4 (1.43K оценок), 5M+ скачиваний; earn-online.me: в 1,690 отзывах 175 «не заплатили» и 28 «заплатили»; баланс замирает у порога вывода",
+   "source": "Google Play; earn-online.me; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "JoyShorts",
+   "kind": "видео (короткие драмы)",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.Funny.Reel",
+   "note": "Google Play 10K+ скачиваний, 18+, MomoTeam, обновлён 01.12.2026",
+   "source": "Google Play; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "ReelsFun",
+   "kind": "видео (короткие драмы)",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.Really.Dramas",
+   "note": "Google Play 5.0 (11 оценок), 10K+ скачиваний, 18+, MomoTeam",
+   "source": "Google Play; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "ShortCoinPocket",
+   "kind": "видео (короткие сериалы)",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.puzzle.rune.flow",
+   "note": "Google Play 10K+ скачиваний, Shinemark Industrial Limited, обновлён 08.12.2026",
+   "source": "Google Play; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "MiniReels",
+   "kind": "видео (короткие драмы) + реклама",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.minireels.app",
+   "note": "Google Play 4.3 (4.57K оценок), 1M+ скачиваний, 12+, PixzCity; в отзывах: баланс замирает перед $300, выплата висит на «verifying»",
+   "source": "Google Play; myroomismyoffice.com; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "HotMini: Dramas & Cash Rewards",
+   "kind": "видео (короткие драмы) + реклама",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.hotmini.drama.hot",
+   "note": "Google Play 4.4 (3.3M оценок), 50M+ скачиваний, 17+, Tasawq; в отзывах: выплата на $300 висит на «verifying», у порога начисляют по центу",
+   "source": "Google Play; shortdramatop.com; unstar.app; payoutfacts.com/apps (нет в списке)",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "MicroDrama",
+   "kind": "короткие драмы + реклама",
+   "score": null,
+   "verdict": "выплаты не подтверждены",
+   "url": "https://play.google.com/store/apps/details?id=com.shortbox.drama",
+   "note": "Google Play 4.8 (176K оценок), 10M+ скачиваний, 12+, разработчик JIANZHOU TEC HK LIMITED; App Store 4.8 (20K оценок), 16+; PayoutFacts не отслеживает; в отзывах App Store: вывод с $300, у порога начисляют по центу, выплата висит на «verifying»",
+   "source": "Google Play, App Store (id6738779896), synthiya.ai, chrome-stats.com",
+   "checked": "2026-12-28"
+  }
+ ]
+}

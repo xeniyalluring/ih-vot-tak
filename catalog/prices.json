@@ -1,0 +1,32 @@
+{
+  "note": "Единый прайс. 445 ₸ — только карточки без повести в Telegram. 990 ₸ — карточки с повестью/текстом, игры, посты в Facebook (профиль и страница). Поэмы — как в постах Facebook (1500 ₸).",
+  "currency": "KZT",
+  "items": {
+    "card_telegram": {
+      "price": 445,
+      "what": "карточка 1920×1080 без повести",
+      "where": "Telegram — канал «Карточки для сообщества в ютюб»"
+    },
+    "card_story_youtube": {
+      "price": 990,
+      "what": "карточка с повестью или другим текстом",
+      "where": "Сообщество YouTube — youtube.com/@Xeniy-g6i9m/community"
+    },
+    "game": {
+      "price": 990,
+      "what": "игра",
+      "where": "Сообщество YouTube, плейлист «Еда-бой»"
+    },
+    "post_facebook": {
+      "price": 990,
+      "what": "пост с карточкой",
+      "where": "Facebook — профиль Xeniya Larina и страница Xeniy Alluring"
+    },
+    "poem": {
+      "price": 1500,
+      "what": "поэма в PDF",
+      "where": "Facebook — профиль, страница, Marketplace",
+      "note": "как указано в постах Facebook"
+    }
+  }
+}

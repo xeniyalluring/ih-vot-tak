@@ -22,13 +22,15 @@ TR = {
  'х':'h','ц':'ts','ч':'ch','ш':'sh','щ':'sch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya',
 }
 
-def slug(name, maxlen=44):
-    s = name.lower()
-    s = ''.join(TR.get(c, c) for c in s)
-    s = re.sub(r'[^a-z0-9]+', '_', s).strip('_')
-    s = re.sub(r'_+', '_', s)
+def slug(name, maxlen=60):
+    """Имя файла из названия товара: по-русски, строчными, пробелы → '_'."""
+    s = (name or '').lower().strip().replace('×', 'x')
+    s = re.sub(r'[\\/:*?"<>|]', '-', s)
+    s = re.sub(r'\s+', '_', s)
+    s = re.sub(r'_+', '_', s).strip('._-')
     if len(s) > maxlen:
-        s = s[:maxlen].rstrip('_')
+        cut = s[:maxlen]
+        s = cut[:cut.rfind('_')] if '_' in cut else cut
     return s or 'tovar'
 
 def fetch(url, path):
